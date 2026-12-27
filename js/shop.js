@@ -189,11 +189,50 @@ for (const tab of productsSection.querySelectorAll('[data-collection]')) {
   };
 }
 
+// Меню в шапке использует те же категории, что и каталог на странице.
+const categories = document.querySelector('.header__categories');
+const catalogButton = categories.querySelector('button');
+const dropdown = categories.querySelector('nav');
+let pinned = false;
+
+function closeCatalog() {
+  pinned = false;
+  categories.classList.remove('header__categories--open');
+}
+
+categories.onpointerenter = (event) => {
+  if (event.pointerType === 'mouse') categories.classList.add('header__categories--open');
+};
+categories.onpointerleave = () => {
+  if (!pinned && !dropdown.contains(document.activeElement)) closeCatalog();
+};
+catalogButton.onclick = () => {
+  pinned = !pinned;
+  categories.classList.toggle('header__categories--open', pinned);
+};
+dropdown.onclick = closeCatalog;
+document.addEventListener('click', (event) => {
+  if (!categories.contains(event.target)) closeCatalog();
+});
+categories.onfocusout = (event) => {
+  if (!categories.contains(event.relatedTarget)) closeCatalog();
+};
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && categories.classList.contains('header__categories--open')) {
+    closeCatalog();
+    catalogButton.focus();
+  }
+});
+
 for (const link of document.querySelectorAll('#catalog a.category')) {
-  link.onclick = () => {
+  const item = document.createElement('a');
+  item.textContent = link.querySelector('h3').innerText.replace(/\s+/g, ' ');
+  item.href = link.getAttribute('href');
+  dropdown.append(item);
+  item.onclick = link.onclick = () => {
     searchField.value = '';
     const items = products.filter((product) => product.category === link);
-    const name = link.querySelector('h3').innerText.replace(/\s+/g, ' ');
+    const name = item.textContent;
     showSelection(items, items.length ? name + ' · Товаров: ' + items.length : 'В категории «' + name + '» пока нет товаров.');
   };
 }

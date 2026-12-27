@@ -58,7 +58,12 @@
     </header>
     <div class="header">
         <div class="container header__bottom">
-            <a class="header__catalog" href="#catalog">Каталог <img src="images/icons/catalog.png" alt=""></a>
+            <div class="header__categories">
+                <button class="header__catalog" type="button">Каталог <img src="images/icons/catalog.png" alt=""></button>
+                <nav class="header__dropdown">
+                    <a href="#catalog">Все категории</a>
+                </nav>
+            </div>
             <form class="search">
                 <label class="visually-hidden" for="shop-search">Поиск по товарам</label>
                 <input class="search__input" id="shop-search" name="q" type="search" placeholder="Поиск">
