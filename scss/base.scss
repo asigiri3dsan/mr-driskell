@@ -1,0 +1,95 @@
+@font-face {
+  font-family: Forum;
+  src: url("../fonts/forum-400.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Jost;
+  src: url("../fonts/jost-300.ttf") format("truetype");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Jost;
+  src: url("../fonts/jost-400.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Jost;
+  src: url("../fonts/jost-500.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Jost;
+  src: url("../fonts/jost-700.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Montserrat;
+  src: url("../fonts/montserrat.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --gold: #bb8c5f;
+  --brown: #524336;
+  --text: #3e424b;
+  --muted: #636b78;
+  --white: #faf6f2;
+  --paper: #eeeeee;
+  --card: #f5f5f5;
+  --black: #050402;
+  --main-font: Jost, sans-serif;
+  --heading-font: Forum, serif;
+  --footer-font: Montserrat, Jost, sans-serif;
+  --container: 1216px;
+  --gutter: 20px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scrollbar-gutter: auto; }
+html:has(dialog[open]) { overflow: hidden; }
+
+body { margin: 0; min-width: 320px; background: var(--paper); color: var(--text); font: 400 17px / 1.4 var(--main-font); }
+h1, h2, h3, p { margin: 0; }
+ul { margin: 0; padding: 0; list-style: none; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+button { color: inherit; }
+img { display: block; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+.container {
+  width: min(var(--container), calc(100% - var(--gutter) * 2));
+  margin-inline: auto;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link { position: fixed; z-index: 20; top: -100px; left: 20px; padding: 12px 20px; background: var(--black); color: var(--white); }
+.skip-link:focus { top: 10px; }
+.section-title { font: 400 60px / 1 var(--heading-font); text-align: center; }
+
+@media (max-width: 700px) {
+  :root { --gutter: 16px; }
+  .section-title { font-size: 42px; }
+}

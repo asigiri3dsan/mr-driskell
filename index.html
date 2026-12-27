@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Оборудование и расходные материалы для тату-мастеров в интернет-магазине Mr. Driskell.">
+    <title>Mr. Driskell — тату-магазин</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/shop.js"></script>
+    <script defer src="js/carousels.js"></script>
+    <script defer src="js/forms.js"></script>
+</head>
+
+<body id="top">
+    <!-- Шапка -->
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <header class="header header--sticky">
+        <div class="container">
+            <div class="header__top">
+                <div class="header__contacts">
+                    <div>
+                        <a class="header__contact" href="tel:+79525525252">
+                            <span class="header__icon-slot"><img src="images/icons/call.png" alt=""></span> +7 952 552-52-52
+                        </a>
+                        <ul class="header__messengers">
+                            <li><a href="404.html">Viber</a></li>
+                            <li><a href="404.html">Whats App</a></li>
+                            <li><a href="404.html">Telegram</a></li>
+                        </ul>
+                    </div>
+                    <a class="header__contact header__email" href="mailto:Mr.Driskell@mail.ru">
+                        <span class="header__icon-slot"><img src="images/icons/mail.png" alt=""></span> Mr.Driskell@mail.ru
+                    </a>
+                </div>
+                <a class="logo" href="#top">
+                    <span class="logo__name">mr. driskell</span>
+                    <span class="logo__line"></span>
+                    <span class="logo__caption">Tattoo shop</span>
+                </a>
+                <div class="header__actions">
+                    <div class="header__cart">
+                        <button class="header__cart-button" type="button" data-open="cart-dialog" title="Корзина">
+                            <span class="header__cart-price">0 ₽</span>
+                            <span class="icon-button"><img src="images/icons/cart.png" alt="Корзина"></span>
+                            <span class="header__count">0</span>
+                        </button>
+                    </div>
+                    <button class="icon-button" type="button" data-open="favorites-dialog" title="Избранное">
+                        <img src="images/icons/header-heart.png" alt="Избранное">
+                    </button>
+                    <button class="icon-button" type="button" data-open="account-dialog" title="Личный кабинет">
+                        <img src="images/icons/user.png" alt="Личный кабинет">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="header">
+        <div class="container header__bottom">
+            <a class="header__catalog" href="#catalog">Каталог <img src="images/icons/catalog.png" alt=""></a>
+            <form class="search">
+                <label class="visually-hidden" for="shop-search">Поиск по товарам</label>
+                <input class="search__input" id="shop-search" name="q" type="search" placeholder="Поиск">
+                <button class="search__submit" type="submit" title="Найти"><img src="images/icons/search.png" alt="Найти"></button>
+            </form>
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li><a href="404.html">Промокоды</a></li>
+                    <li><a href="#offers">Скидки</a></li>
+                    <li><a href="404.html">Помощь</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <main id="main">
+      <!-- 01. Главный баннер -->
+      <section class="hero">
+        <img
+          class="hero__image"
+          src="images/banners/hero-original.png"
+          width="1920"
+          height="1080"
+          alt="Тату-машинка в руке мастера"
+          fetchpriority="high">
+        <div class="container hero__inner">
+          <h1 class="hero__title" id="hero-title">
+            Лучшие товары<br>в мире татуировок
+          </h1>
+          <p class="hero__text">
+            Оборудование и расходники<br>для самых ярких и качественных работ
+          </p>
+          <a class="button button--filled hero__button" href="#catalog"
+            >Смотреть каталог</a
+          >
+        </div>
+        </section>
+
+        <!-- 02. Товары -->
+        <section class="products container" id="products">
+            <h2 class="visually-hidden" id="products-title">Новые поступления</h2>
+            <ul class="products__tabs">
+                <li><button class="products__tab" type="button" data-collection="hits">Хиты продаж</button></li>
+                <li><button class="products__tab" type="button" data-collection="popular">Самые популярные</button></li>
+                <li><button class="products__tab" type="button" data-collection="new">Новые поступления</button></li>
+                <li><button class="products__tab" type="button" data-collection="sale">Акционные товары</button></li>
+            </ul>
+            <p class="products__status" hidden></p>
+            <div class="products__grid">
+                <article class="card card--spin" data-product="kitsune" data-category="category-machines" data-collections="hits popular">
+                    <input class="card__view-toggle" type="radio" name="kitsune-view" id="kitsune-view-1" checked>
+                    <input class="card__view-toggle" type="radio" name="kitsune-view" id="kitsune-view-2">
+                    <input class="card__view-toggle" type="radio" name="kitsune-view" id="kitsune-view-3">
+                    <input class="card__view-toggle" type="radio" name="kitsune-view" id="kitsune-view-4">
+                    <div class="card__gallery card__gallery--spin">
+                        <img class="card__image card__image--view card__image--view-1" src="images/product/kitsune-design.jpg" width="289" height="289" alt="Foxxx Kitsune Mini Black Vintage RCA — вид спереди" fetchpriority="high">
+                        <img class="card__image card__image--view card__image--view-2" src="images/product/kitsune-view-2.png" alt="Foxxx Kitsune Mini Black Vintage RCA — ракурс 2" loading="lazy">
+                        <img class="card__image card__image--view card__image--view-3" src="images/product/kitsune-view-3.png" alt="Foxxx Kitsune Mini Black Vintage RCA — ракурс 3" loading="lazy">
+                        <img class="card__image card__image--view card__image--view-4" src="images/product/kitsune-view-4.png" alt="Foxxx Kitsune Mini Black Vintage RCA — ракурс 4" loading="lazy">
+                    </div>
+                    <span class="card__badge">Новинка</span>
+                    <button class="icon-button card__favorite card__favorite--active" type="button" title="Добавить в избранное"><span class="visually-hidden">Добавить в избранное</span></button>
+                    <div class="card__dots">
+                        <label class="card__dot" for="kitsune-view-1"></label>
+                        <label class="card__dot" for="kitsune-view-2"></label>
+                        <label class="card__dot" for="kitsune-view-3"></label>
+                        <label class="card__dot" for="kitsune-view-4"></label>
+                    </div>
+                    <h3 class="card__title">Foxxx Kitsune Mini Black Vintage RCA</h3>
+                    <p class="card__price">6 000 ₽</p>
+                
+                    <button class="button button--small card__buy" type="button">
+                        Добавить в корзину
+                    </button>
+                </article>
+                <article class="card" data-product="viper" data-category="category-machines" data-collections="hits popular">
+                    <div class="card__gallery"><img class="card__image" src="images/product/foxxx-viper.png" width="289" height="228" alt="Foxxx Viper Fox Golden Vintage Lot #1 RCA" loading="lazy"></div>
+                    <span class="card__badge">Новинка</span>
+                    <button class="icon-button card__favorite" type="button" title="Добавить в избранное"><span class="visually-hidden">Добавить в избранное</span></button>
+                    <div class="card__dots">
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                    </div>
+                    <h3 class="card__title">
+                        Foxxx Viper Fox Golden Vintage Lot #1 RCA
+                    </h3>
+                    <p class="card__price">8 730 ₽</p>
+                    <button class="button button--small card__buy" type="button">
+              Добавить в корзину
+            </button>
+                </article>
+                <article class="card" data-product="gloves" data-category="category-protection" data-collections="hits">
+                    <div class="card__gallery"><img class="card__image" src="images/product/gloves-design.png" width="289" height="228" alt="Нитровиниловые перчатки Wally Plastic S" loading="lazy"></div>
+                    <span class="card__badge">Новинка</span>
+                    <button class="icon-button card__favorite" type="button" title="Добавить в избранное"><span class="visually-hidden">Добавить в избранное</span></button>
+                    <div class="card__dots">
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                    </div>
+                    <h3 class="card__title">Нитровиниловые перчатки Wally Plastic S</h3>
+                    <p class="card__price">20 ₽</p>
+                
+                    <button class="button button--small card__buy" type="button">
+                        Добавить в корзину
+                    </button>
+                </article>
+                <article class="card" data-product="grip" data-category="category-grips" data-collections="popular">
+                    <div class="card__gallery"><img class="card__image" src="images/product/grip.png" width="289" height="228" alt="Forever Cartridge Grip Ergo 30 mm Огненно-Рыжий" loading="lazy"></div>
+                    <span class="card__badge">Новинка</span>
+                    <button class="icon-button card__favorite card__favorite--active" type="button" title="Добавить в избранное"><span class="visually-hidden">Добавить в избранное</span></button>
+                    <div class="card__dots">
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                    </div>
+                    <h3 class="card__title">
+                        Forever Cartridge Grip Ergo 30 mm Огненно-Рыжий
+                    </h3>
+                    <p class="card__price">2 037 ₽</p>
+                
+                    <button class="button button--small card__buy" type="button">
+                        Добавить в корзину
+                    </button>
+                </article>
+                <article class="card" data-product="verge-pink" data-category="category-machines" data-collections="popular">
+                    <div class="card__gallery"><img class="card__image" src="images/product/verge-pink-design.png" width="289" height="228" alt="Verge Direct 2.1 Pink gip EGO 4 mm liners" loading="lazy"></div>
+                    <span class="card__badge">Новинка</span>
+                    <button class="icon-button card__favorite" type="button" title="Добавить в избранное"><span class="visually-hidden">Добавить в избранное</span></button>
+                    <div class="card__dots">
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                    </div>
+                    <h3 class="card__title">
+                        Verge Direct 2.1 Pink gip EGO 4 mm liners
+                    </h3>
+                    <p class="card__price">2 037 ₽</p>
+                
+                    <button class="button button--small card__buy" type="button">
+                        Добавить в корзину
+                    </button>
+                </article>
+                <article class="card" data-product="deuce" data-category="category-machines" data-collections="">
+                    <div class="card__gallery"><img class="card__image" src="images/product/deuce-design.png" width="289" height="228" alt="Deuce Machines Direct Drive #7 RCA Samurai" loading="lazy"></div>
+                    <span class="card__badge">Новинка</span>
+                    <button class="icon-button card__favorite" type="button" title="Добавить в избранное"><span class="visually-hidden">Добавить в избранное</span></button>
+                    <div class="card__dots">
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                    </div>
+                    <h3 class="card__title">
+                        Deuce Machines Direct Drive #7 RCA Samurai
+                    </h3>
+                    <p class="card__price">8 000 ₽</p>
+                
+                    <button class="button button--small card__buy" type="button">
+                        Добавить в корзину
+                    </button>
+                </article>
+                <article class="card" data-product="cyborg" data-category="category-machines" data-collections="">
+                    <div class="card__gallery"><img class="card__image" src="images/product/cyborg-design.png" width="289" height="228" alt="Cyborg Machines Alter Rotary Axis Cross Sexy Nymph" loading="lazy"></div>
+                    <span class="card__badge">Новинка</span>
+                    <button class="icon-button card__favorite" type="button" title="Добавить в избранное"><span class="visually-hidden">Добавить в избранное</span></button>
+                    <div class="card__dots">
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                    </div>
+                    <h3 class="card__title">
+                        Cyborg Machines Alter Rotary Axis Cross Sexy Nymph
+                    </h3>
+                    <p class="card__price">11 000 ₽</p>
+                
+                    <button class="button button--small card__buy" type="button">
+                        Добавить в корзину
+                    </button>
+                </article>
+                <article class="card" data-product="verge-gunmetal" data-category="category-machines" data-collections="">
+                    <div class="card__gallery"><img class="card__image" src="images/product/verge-gunmetal-design.png" width="289" height="228" alt="Verge Direct 2.1 Gunmetal" loading="lazy"></div>
+                    <span class="card__badge">Новинка</span>
+                    <button class="icon-button card__favorite" type="button" title="Добавить в избранное"><span class="visually-hidden">Добавить в избранное</span></button>
+                    <div class="card__dots">
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                        <span class="card__dot"></span><span class="card__dot"></span>
+                    </div>
+                    <h3 class="card__title">Verge Direct 2.1 Gunmetal</h3>
+                    <p class="card__price">10 900 ₽</p>
+                
+                    <button class="button button--small card__buy" type="button">
+                        Добавить в корзину
+                    </button>
+                </article>
+            </div>
+            <div class="products__more">
+                <button class="button" type="button">Показать ещё</button>
+            </div>
+            <p class="products__more-status" hidden>Все товары показаны.</p>
+        </section>
+
+        <!-- 03. Каталог: четыре строки с разной шириной колонок. -->
+        <section class="catalog container" id="catalog">
+            <h2 class="section-title" id="catalog-title">Каталог</h2>
+            <div class="catalog__grid">
+                <div class="catalog__row catalog__row--one">
+                    <a class="category category--kits" id="category-tattoo-kits" href="#products">
+                        <img class="category__image" src="images/category/tattoo-kits.jpg" alt="" loading="lazy">
+                        <h3 class="category__title">Тату<br>наборы</h3>
+                    </a>
+                    <a class="category category--grips" id="category-grips" href="#products">
+                        <img class="category__image" src="images/category/grips-design.jpg" alt="" loading="lazy">
+                        <h3 class="category__title">Держатели</h3>
+                    </a>
+                </div>
+                <div class="catalog__row catalog__row--two">
+                    <a class="category category--machines" id="category-machines" href="#products">
+                        <img class="category__image" src="images/category/machines.png" alt="" loading="lazy">
+                        <h3 class="category__title">Тату машинки</h3>
+                    </a>
+                    <a class="category category--pedals" id="category-pedals" href="#products">
+                        <img class="category__image" src="images/category/pedals.png" alt="" loading="lazy">
+                        <h3 class="category__title">Педали и провода</h3>
+                    </a>
+                    <a class="category category--inks" id="category-inks" href="#products">
+                        <img class="category__image" src="images/category/inks.jpg" alt="" loading="lazy">
+                        <h3 class="category__title">Краски</h3>
+                    </a>
+                </div>
+                <div class="catalog__row catalog__row--three">
+                    <a class="category category--power" id="category-power-supplies" href="#products">
+                        <img class="category__image" src="images/category/power-supplies.jpg" alt="" loading="lazy">
+                        <h3 class="category__title">Блоки питания</h3>
+                    </a>
+                    <a class="category category--tips" id="category-tips" href="#products">
+                        <img class="category__image" src="images/category/tips.jpg" alt="" loading="lazy">
+                        <h3 class="category__title">Наконечники</h3>
+                    </a>
+                    <a class="category category--needles" id="category-needles" href="#products">
+                        <img class="category__image" src="images/category/needles.jpg" alt="" loading="lazy">
+                        <h3 class="category__title">Тату иглы</h3>
+                    </a>
+                </div>
+                <div class="catalog__row catalog__row--four">
+                    <a class="category category--protection" id="category-protection" href="#products">
+                        <img class="category__image" src="images/category/protection.png" alt="" loading="lazy">
+                        <h3 class="category__title">Защита, ёмкости,<br>расходники</h3>
+                    </a>
+                    <a class="category category--accessories" id="category-accessories" href="#products">
+                        <img class="category__image" src="images/category/accessories-design.png" alt="" loading="lazy">
+                        <h3 class="category__title">Аксессуары</h3>
+                    </a>
+                    <a class="category category--printers" id="category-printers" href="#products">
+                        <img class="category__image" src="images/category/printers.jpg" alt="" loading="lazy">
+                        <h3 class="category__title">Принтеры и планшеты</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04. Промоблоки -->
+        <div class="banners" id="offers">
+            <article class="banner banner--ink">
+                <img class="banner__image" src="images/promo/ink-banner.jpg" alt="Флаконы с пигментами для татуировки" loading="lazy">
+                <h2 class="banner__title">Краски Lip Nitn</h2>
+                <a class="banner__link" href="#catalog">Смотреть в каталоге</a>
+            </article>
+            <article class="banner banner--machine">
+                <img class="banner__image" src="images/promo/machine-banner.jpg" alt="Профессиональная тату-машинка" loading="lazy">
+                <h2 class="banner__title">Foxx viper —<br>хит 2021 года</h2>
+                <a class="banner__link" href="#catalog">Смотреть в каталоге</a>
+            </article>
+        </div>
+
+        <!-- 05. Бренды -->
+        <section class="brands">
+            <div class="brands__inner">
+                <div class="brands__heading">
+                    <h2 class="section-title" id="brands-title">Популярные бренды</h2>
+                    <button class="brands__all" type="button" data-open="brands-dialog">Смотреть все</button>
+                </div>
+                <button class="square-arrow square-arrow--left brands__arrow brands__arrow--prev" type="button" title="Предыдущие бренды"><span class="visually-hidden">Предыдущие бренды</span></button>
+                <ul class="brands__list">
+                    <li class="brands__item brands__item--kurosumi"><img src="images/icons/kuro-sumi.png" alt="Kuro Sumi" loading="lazy"></li>
+                    <li class="brands__item brands__item--hanafy"><img src="images/brands/hanafy.png" alt="Hanafy" loading="lazy"></li>
+                    <li class="brands__item"><img src="images/brands/tattorevive.png" alt="Tattoo Revive" loading="lazy"></li>
+                    <li class="brands__item brands__item--aloe"><img src="images/brands/aloe-tattoo.jpg" alt="Aloe Tattoo" loading="lazy"></li>
+                    <li class="brands__item"><img src="images/brands/dermalize.jpg" alt="Dermalize" loading="lazy"></li>
+                    <li class="brands__item"><img src="images/brands/face-body.png" alt="Face and Body" loading="lazy"></li>
+                    <li class="brands__item"><img src="images/brands/h2ocean.png" alt="H2Ocean" loading="lazy"></li>
+                    <li class="brands__item"><img src="images/brands/ink-machines.png" alt="Ink Machines" loading="lazy"></li>
+                    <li class="brands__item"><img src="images/brands/cheyenne.jpg" alt="Cheyenne" loading="lazy"></li>
+                    <li class="brands__item"><img src="images/brands/kwadron.png" alt="Kwadron" loading="lazy"></li>
+                </ul>
+                <button class="square-arrow brands__arrow brands__arrow--next" type="button" title="Следующие бренды"><span class="visually-hidden">Следующие бренды</span></button>
+            </div>
+        </section>
+
+        <!-- 06. О магазине -->
+        <section class="about" id="about">
+            <img class="about__image" src="images/promo/about-artists.jpg" alt="Тату-мастера за работой" loading="lazy">
+            <div class="about__content">
+                <h2 class="section-title" id="about-title">Тату магазин Mr. Driskell</h2>
+                <p>Приветствуем вас в Tattoo Mall — в нашем тату магазине собираются энтузиасты индустрии, профессиональные мастера и новички, которые только делают первые шаги в тату искусстве. Мы знаем, насколько важно грамотно и точно подобрать инструменты для продуктивных тату сеансов, и помогаем быстро найти то, что поможет их сделать именно такими.
+</p>
+                <p>В нашем ассортименте не просто тату оборудование, это буквально целая команда из грамотных и действительно эффективных помощников на вашем рабочем столе. Пройдя этап долгих разработок и бесчисленных тестов под пристальным взглядом отечественных машиностроителей, космецевтов и брендов с мировым именем, эти товары нарабатывали опыт и каждый день становились лучше, чтобы показать, на что они способны, и помочь раскрыть ваш потенциал.</p>
+                <a class="button about__button" href="404.html">О компании</a>
+            </div>
+        </section>
+
+        <!-- 07. Отзывы -->
+        <section class="reviews" id="reviews">
+            <h2 class="reviews__title" id="reviews-title">Отзывы</h2>
+            <div class="reviews__viewport">
+                <div class="reviews__track">
+                    <div class="review-card review-card--ghost">
+                        <img class="review-card__avatar" src="images/icons/review-mark.png" alt="">
+                        <p class="review-card__text">Положили всё необходимое + наклейку, скидочную карту и леденцы, неожиданным было то, что держатель и клип-корд в наборе пришёл не того цвета, меня даже порадовало, вот только разочаровала одна упакованная игла, которую не получилось адекватно достать</p>
+                        <p class="review-card__author"><span class="review-card__instagram"></span>@mark_love</p>
+                    </div>
+                    <div class="review-card review-card--active">
+                        <img class="review-card__avatar" src="images/promo/review-velli.jpg" alt="">
+                        <p class="review-card__text">Заказал первый раз, заказ пришёл во время, упаковано все отлично, все заказанное соответствует описанию, но есть один маленький ньюанс, коробки все мятые, толи при упаковке так случилось толи на складе так отномятся с товаром, в целом всем доволен, буду заказывать ещё, сайт-магазин рекомендую к покупкам, в целом всем доволен, буду заказывать ещё</p>
+                        <p class="review-card__author"><span class="review-card__instagram"></span>@Velli7350</p>
+                    </div>
+                    <div class="review-card review-card--active review-card--secondary">
+                <img class="review-card__avatar" src="images/icons/review-mark.png" alt="">
+                        <p class="review-card__text">Положили всё необходимое + наклейку, скидочную карту и леденцы, неожиданным было то, что держатель и клип-корд в наборе пришёл не того цвета, меня даже порадовало, вот только разочаровала одна упакованная игла, которую не получилось адекватно достать</p>
+                        <p class="review-card__author"><span class="review-card__instagram"></span>@mark_love</p>
+                    </div>
+                    <div class="review-card review-card--ghost">
+                        <img class="review-card__avatar" src="images/icons/review-mark.png" alt="">
+                        <p class="review-card__text">Положили всё необходимое + наклейку, скидочную карту и леденцы, неожиданным было то, что держатель и клип-корд в наборе пришёл не того цвета, меня даже порадовало, вот только разочаровала одна упакованная игла, которую не получилось адекватно достать</p>
+                        <p class="review-card__author"><span class="review-card__instagram"></span>@mark_love</p>
+                    </div>
+                </div>
+                <button class="square-arrow square-arrow--left reviews__arrow reviews__arrow--prev" type="button" title="Предыдущий отзыв"><span class="visually-hidden">Предыдущий отзыв</span></button>
+                <button class="square-arrow reviews__arrow reviews__arrow--next" type="button" title="Следующий отзыв"><span class="visually-hidden">Следующий отзыв</span></button>
+            </div>
+            <div class="reviews__pagination">
+                <button class="square-dot square-dot--active" type="button" title="Первый отзыв"><span class="visually-hidden">Первый отзыв</span></button>
+                <button class="square-dot" type="button" title="Второй отзыв"><span class="visually-hidden">Второй отзыв</span></button>
+            </div>
+        </section>
+
+        <!-- 08. Подписка на новости магазина -->
+        <section class="newsletter" id="newsletter">
+            <div class="newsletter__content">
+                <h2 class="newsletter__title" id="newsletter-title">Узнавайте первыми</h2>
+                <p class="newsletter__intro">Подпишитесь на новостную рассылку<br class="newsletter__desktop-break"> с самыми интересными новостями и акциями</p>
+                <form class="newsletter__form">
+                    <label class="newsletter__field">
+                        <span>Эл. почта</span>
+                        <input type="email" name="email" placeholder="Figur@mail.ru" autocomplete="email" required>
+                    </label>
+                    <label class="newsletter__field">
+                        <span>Имя</span>
+                        <input type="text" name="name" placeholder="Введите имя" autocomplete="given-name" pattern=".*\S.*" required>
+                    </label>
+                    <label class="consent newsletter__consent">
+                        <input type="checkbox" name="consent" checked required>
+                        <span>Вы соглашаетесь на обработку ваших персональных данных</span>
+                    </label>
+                    <button class="button button--filled newsletter__submit" type="submit">Подписаться</button>
+                    <p class="newsletter__status" hidden>Поля заполнены. Отправка подписки в этой версии пока не подключена.</p>
+                </form>
+            </div>
+            <div class="newsletter__visual">
+                <img src="images/promo/contact-arm.jpg" alt="Тату-мастер наносит татуировку" loading="lazy">
+                <a class="newsletter__back-top" href="#top">
+                    <span>Вернуться вверх</span>
+                    <span class="square-arrow square-arrow--up"></span>
+                </a>
+            </div>
+        </section>
+        </main>
+
+        <footer class="footer" id="contacts">
+            <div class="container footer__inner">
+                <div class="footer__brand">
+                    <a class="logo footer__logo" href="#top">
+                        <span class="logo__name">mr. driskell</span>
+                        <span class="logo__line"></span>
+                        <span class="logo__caption">Tattoo shop</span>
+                    </a>
+                    <a class="footer__privacy" href="404.html">Политика конфиденциальности</a>
+                </div>
+                <nav>
+                    <ul class="footer__links">
+                        <li><a href="404.html">Промокоды</a></li>
+                        <li><a href="#offers">Скидки</a></li>
+                        <li><a href="404.html">Помощь</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="footer__contacts">
+                    <div class="footer__phone-row">
+                        <a class="footer__contact" href="tel:88006006191"><img src="images/icons/call.png" alt="">8 800 600-61-91</a>
+                        <ul class="footer__socials">
+                            <li><a href="404.html"><img src="images/icons/telegram.svg" alt="Telegram"></a></li>
+                            <li><a href="404.html"><img src="images/icons/viber.svg" alt="Viber"></a></li>
+                            <li><a href="404.html"><img src="images/icons/whatsapp.svg" alt="WhatsApp"></a></li>
+                        </ul>
+                    </div>
+                    <p class="footer__hours">Время работы: с 9:00 до 20:00 по мск</p>
+                    <a class="footer__contact footer__email" href="mailto:Mr.Driskell@mail.ru"><img src="images/icons/mail.png" alt="">Mr.Driskell@mail.ru</a>
+                </div>
+            </div>
+        </footer>
+
+        <dialog class="shop-dialog shop-dialog--account" id="account-dialog" closedby="any">
+            <form class="shop-dialog__close" method="dialog"><button type="submit" title="Закрыть">×</button></form>
+            <section class="account-panel" data-account-panel="phone">
+                <h2 class="shop-dialog__title">Личный кабинет</h2>
+                <form id="account-phone-form" method="dialog">
+                    <label class="account-panel__field">
+                        <span>Введите номер</span>
+                        <input type="tel" name="phone" autocomplete="tel" placeholder="+7 000 000-00-00" pattern="\+?(?:[\s\(\)\-]*[0-9]){10,15}[\s\(\)\-]*" maxlength="24" title="Введите от 10 до 15 цифр номера телефона" required>
+                    </label>
+                    <button class="button button--filled account-panel__submit" type="submit">Получить код в SMS</button>
+                    <label class="consent account-panel__consent">
+                        <input type="checkbox" name="consent" checked required>
+                        <span>При входе или регистрации вы соглашаетесь с условиями предоставления сервиса</span>
+                    </label>
+                </form>
+            </section>
+            <section class="account-panel" data-account-panel="code" hidden>
+                <h2 class="shop-dialog__title">Введите код</h2>
+                <form id="account-code-form" method="dialog">
+                    <div class="account-panel__otp">
+                        <input type="text" inputmode="numeric" title="Первая цифра" pattern="[0-9]" maxlength="1" required>
+                        <input type="text" inputmode="numeric" title="Вторая цифра" pattern="[0-9]" maxlength="1" required>
+                        <input type="text" inputmode="numeric" title="Третья цифра" pattern="[0-9]" maxlength="1" required>
+                        <input type="text" inputmode="numeric" title="Четвёртая цифра" pattern="[0-9]" maxlength="1" required>
+                        <button type="submit" title="Подтвердить код">Ок</button>
+                    </div>
+                    <div class="account-panel__message">
+                        <p>Демонстрационный код: <strong data-demo-code></strong></p>
+                        <p>Введите четыре цифры. SMS в этой версии не отправляется.</p>
+                        <p data-resend-timer></p>
+                        <p class="account-panel__error" hidden>Код не совпадает. Проверьте цифры.</p>
+                    </div>
+                    <button class="account-panel__resend" type="button" disabled>Запросить новый код</button>
+                    <label class="consent account-panel__consent">
+                        <input type="checkbox" name="consent" checked required>
+                        <span>При входе или регистрации вы соглашаетесь с условиями предоставления сервиса</span>
+                    </label>
+                </form>
+            </section>
+            <section class="account-panel" data-account-panel="profile" hidden>
+                <h2 class="shop-dialog__title">Личный кабинет</h2>
+                <p class="account-panel__signed-in">Демонстрационный вход выполнен.</p>
+                <button class="button account-panel__submit" type="button" data-sign-out>Выйти</button>
+            </section>
+        </dialog>
+
+        <dialog class="shop-dialog shop-dialog--list" id="cart-dialog" closedby="any">
+            <form class="shop-dialog__close" method="dialog"><button type="submit" title="Закрыть">×</button></form>
+            <h2 class="shop-dialog__title">Корзина</h2>
+            <p class="shop-dialog__empty">В корзине пока ничего нет.</p>
+            <ul class="shop-dialog__items"></ul>
+            <div class="shop-dialog__total" hidden><span>Итого</span><strong>0 ₽</strong></div>
+        </dialog>
+
+        <dialog class="shop-dialog shop-dialog--list" id="favorites-dialog" closedby="any">
+            <form class="shop-dialog__close" method="dialog"><button type="submit" title="Закрыть">×</button></form>
+            <h2 class="shop-dialog__title">Избранное</h2>
+            <p class="shop-dialog__empty">Здесь будут товары, которые вы отметили сердечком.</p>
+            <ul class="shop-dialog__items"></ul>
+        </dialog>
+
+        <dialog class="shop-dialog shop-dialog--list" id="brands-dialog" closedby="any">
+            <form class="shop-dialog__close" method="dialog"><button type="submit" title="Закрыть">×</button></form>
+            <h2 class="shop-dialog__title">Все бренды</h2>
+            <ul class="shop-dialog__brands"></ul>
+        </dialog>
+
+        <template id="shop-item-template">
+            <li class="shop-item">
+                <img class="shop-item__image" alt="" loading="lazy">
+                <div>
+                    <p class="shop-item__name"></p>
+                    <p class="shop-item__price"></p>
+                </div>
+                <div class="shop-item__actions" data-cart-actions hidden>
+                    <div class="shop-item__stepper">
+                        <button class="shop-item__button" type="button" data-step="-1" title="Уменьшить количество">−</button>
+                        <span data-item-count></span>
+                        <button class="shop-item__button" type="button" data-step="1" title="Увеличить количество">+</button>
+                    </div>
+                    <button class="shop-item__button" type="button" data-remove>Удалить</button>
+                </div>
+                <div class="shop-item__actions" data-favorites-actions hidden>
+                    <button class="shop-item__button" type="button" data-add>В корзину</button>
+                    <button class="shop-item__button" type="button" data-unfavorite title="Убрать из избранного">Убрать</button>
+                </div>
+            </li>
+        </template>
+</body>
+
+</html>

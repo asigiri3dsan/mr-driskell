@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 70">
+  <defs>
+    <path id="outline" d="M15 0H260V26.25L275 35 260 43.75V70H15V43.75L0 35 15 26.25Z"/>
+    <clipPath id="inside"><use href="#outline"/></clipPath>
+  </defs>
+  <use href="#outline" fill="none" stroke="#bb8c5f" stroke-width="4" clip-path="url(#inside)"/>
+</svg>

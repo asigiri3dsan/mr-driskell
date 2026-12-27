@@ -1,0 +1,65 @@
+.button {
+  display: inline-flex;
+  width: 275px;
+  max-width: 100%;
+  min-height: 70px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px 4px;
+  border: 0;
+  background: transparent url("../images/icons/button-outline.svg") center / 100% 100% no-repeat;
+  color: var(--gold);
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+  transition: color 180ms ease;
+}
+
+.button--filled { background-image: url("../images/icons/button-filled.svg"); color: var(--white); }
+.button--transparent { background-image: url("../images/icons/button-transparent.svg"); }
+.button--small {
+  width: 259px;
+  min-height: 50px;
+  padding-inline: 16px;
+  background-image: url("../images/icons/button-small-outline.svg");
+}
+.button:not(:disabled) { cursor: pointer; }
+.button:hover, .button:focus-visible { background-image: url("../images/icons/button-filled.svg"); color: var(--white); }
+.button--filled:hover, .button--filled:focus-visible { background-image: url("../images/icons/button-hover.svg"); }
+.button--small:hover, .button--small:focus-visible { background-image: url("../images/icons/button-small-hover.svg"); }
+
+.icon-button {
+  display: inline-grid;
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.square-arrow {
+  display: grid;
+  width: 50px;
+  height: 50px;
+  place-items: center;
+  padding: 0;
+  border: 1.5px solid var(--gold);
+  background: var(--paper);
+  color: var(--gold);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.square-arrow::before {
+  content: "";
+  width: 11px;
+  height: 12px;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.square-arrow--left::before { rotate: 180deg; }
+.square-arrow--up::before { rotate: -90deg; }
+.square-arrow:hover { background: var(--brown); color: var(--white); }
+
+.square-dot { display: block; width: 16px; height: 16px; border: 1px solid var(--brown); }
+.square-dot--active { background: linear-gradient(var(--gold), var(--gold)) center / 10px 10px no-repeat; }
