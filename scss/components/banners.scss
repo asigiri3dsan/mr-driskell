@@ -37,6 +37,11 @@
 .banner__link:hover, .banner__link:focus-visible { color: #e0b288; }
 .banner--ink .banner__title { left: max(30px, calc((100vw - var(--container)) / 2)); }
 
+@media (min-width: 1256px) {
+  .banner--ink .banner__link { left: calc(50% - 34px); }
+  .banner--machine .banner__link { left: calc(50% + 17px); }
+}
+
 @media (max-width: 1100px) {
   .banner__title { left: 30px; font-size: 32px; }
 }

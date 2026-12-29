@@ -7,8 +7,8 @@
 }
 .newsletter__content { min-width: 0; padding: 9px 16px 9px 0; }
 .newsletter__title { font: 400 60px / 1 var(--heading-font); }
-.newsletter__intro { margin: 28px 0 0 1px; max-width: 523px; font-size: 25px; font-weight: 500; line-height: 1.15; }
-.newsletter__form { width: min(393px, 100%); margin-top: 30.5px; }
+.newsletter__intro { margin: 28px 0 0 1px; max-width: 523px; font-size: 25px; font-weight: 500; line-height: 1.16; }
+.newsletter__form { width: min(393px, 100%); margin-top: 30px; }
 .newsletter__field {
   display: grid;
   gap: 9px;

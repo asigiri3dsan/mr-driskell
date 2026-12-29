@@ -113,7 +113,7 @@
   .products__tab { font-size: 22px; }
 }
 
-@media (hover: none) {
+@media (hover: none) and (max-width: 1080px) {
   .card { height: 454px; }
   .card:is(:hover, :focus-within) { --lift: 0px; }
   .card:is(:hover, :focus-within)::before { inset: 0; }

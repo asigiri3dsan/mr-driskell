@@ -1,7 +1,7 @@
 const noCarouselMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 function wrapIndex(index, count) {
-  return (index + count) % count;
+  return ((index % count) + count) % count;
 }
 
 function showCarouselItems(track, items, animate) {
@@ -32,23 +32,25 @@ const reviewsTrack = reviewsSection.querySelector('.reviews__track');
 const reviews = [...reviewsTrack.querySelectorAll('.review-card--active')];
 const reviewDots = [...reviewsSection.querySelectorAll('.reviews__pagination button')];
 let firstReview = 0;
+let reviewPage = reviewDots.findIndex((dot) => dot.classList.contains('square-dot--active'));
 
-// По бокам видны уменьшенные копии соседних отзывов.
-function showReviews(index, animate = true) {
-  firstReview = wrapIndex(index, reviews.length);
+// В макете пять позиций, но только два разных отзыва. Листаем их по кругу.
+function moveReviews(step) {
+  reviewPage = wrapIndex(reviewPage + step, reviewDots.length);
+  firstReview = wrapIndex(firstReview + step, reviews.length);
   const items = ['review-card--ghost', 'review-card--active', 'review-card--active review-card--secondary', 'review-card--ghost'];
+  const offsets = [-1, 0, 1, reviews.length === 2 ? 1 : 2];
   const cards = items.map((classes, position) => {
-    const card = reviews[wrapIndex(firstReview + position - 1, reviews.length)].cloneNode(true);
+    const card = reviews[wrapIndex(firstReview + offsets[position], reviews.length)].cloneNode(true);
     card.className = 'review-card ' + classes;
     return card;
   });
-  showCarouselItems(reviewsTrack, cards, animate);
-  reviewDots.forEach((dot, i) => dot.classList.toggle('square-dot--active', i === firstReview));
+  showCarouselItems(reviewsTrack, cards, true);
+  reviewDots.forEach((dot, i) => dot.classList.toggle('square-dot--active', i === reviewPage));
 }
 
-bindCarousel(reviewsSection, 'reviews', reviewsTrack, (step) => showReviews(firstReview + step));
-reviewDots.forEach((dot, index) => { dot.onclick = () => showReviews(index); });
-showReviews(0, false);
+bindCarousel(reviewsSection, 'reviews', reviewsTrack, moveReviews);
+reviewDots.forEach((dot, index) => { dot.onclick = () => moveReviews(index - reviewPage); });
 
 const brandsSection = document.querySelector('.brands');
 const brandsTrack = brandsSection.querySelector('.brands__list');

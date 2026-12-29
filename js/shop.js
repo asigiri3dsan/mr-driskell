@@ -5,6 +5,7 @@ const productsStatus = productsSection.querySelector('.products__status');
 const moreButton = productsSection.querySelector('.products__more button');
 const moreMessage = productsSection.querySelector('.products__more-status');
 const smallCatalog = matchMedia('(max-width: 620px)');
+const touchScreen = matchMedia('(hover: none)').matches;
 const cartDialog = document.querySelector('#cart-dialog');
 const favoritesDialog = document.querySelector('#favorites-dialog');
 const cartList = cartDialog.querySelector('.shop-dialog__items');
@@ -256,6 +257,8 @@ smallCatalog.addEventListener('change', () => {
 });
 
 for (const product of products) {
+  // На широком сенсорном экране касание карточки открывает кнопку покупки через :focus-within.
+  if (touchScreen) product.card.tabIndex = -1;
   product.cartRow = addShopRow(product, cartList, true);
   product.favoriteRow = addShopRow(product, favoritesList, false);
   product.buy.onclick = () => changeQuantity(product, cart[product.id] + 1);
